@@ -1,11 +1,11 @@
-| Method          | Docs                                |
-| --------------- | ----------------------------------- |
-| sendMessage     | [sendMessage.md](#sendMessage)   |
-| sendPhoto       | [sendPhoto.md](#sendPhoto)       |
-| forwardMessage  | [forwardMessage](#forwardMessage)   |
-| forwardMessages | [forwardMessages](#forwardMessages) |
-| sendAudio       | [sendAudio ](#sendAudio)            |
-| sendDocument    | [sendDocument ](#sendDocument)      |
+| Method          | Docs                                |      | Method          | Docs                                |
+| --------------- | ----------------------------------- |      | --------------- | ----------------------------------- |
+| sendMessage     | [sendMessage.md](#sendMessage)      |      | sendMessage     | [sendMessage.md](#sendMessage)      |
+| sendPhoto       | [sendPhoto.md](#sendPhoto)          |      | sendPhoto       | [sendPhoto.md](#sendPhoto)          |
+| forwardMessage  | [forwardMessage](#forwardMessage)   |      | forwardMessage  | [forwardMessage](#forwardMessage)   |
+| forwardMessages | [forwardMessages](#forwardMessages) |      | forwardMessages | [forwardMessages](#forwardMessages) |
+| sendAudio       | [sendAudio ](#sendAudio)            |      | sendAudio       | [sendAudio ](#sendAudio)            |
+| sendDocument    | [sendDocument ](#sendDocument)      |      | sendDocument    | [sendDocument ](#sendDocument)      |
 
 ### sendMessage
 
