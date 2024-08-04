@@ -1,9 +1,7 @@
-## USAGE
-
 | Method          | Docs                                |
 | --------------- | ----------------------------------- |
-| sendMessage     | [sendMessage.md](#sendMessage.md)   |
-| sendPhoto       | [sendPhoto.md](#sendPhoto.md)       |
+| sendMessage     | [sendMessage.md](#sendMessage)   |
+| sendPhoto       | [sendPhoto.md](#sendPhoto)       |
 | forwardMessage  | [forwardMessage](#forwardMessage)   |
 | forwardMessages | [forwardMessages](#forwardMessages) |
 | sendAudio       | [sendAudio ](#sendAudio)            |
