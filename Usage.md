@@ -7,17 +7,15 @@
 | sendAudio       | [sendAudio ](#sendAudio)            |
 | sendDocument    | [sendDocument ](#sendDocument)      |
 
-### sendMessage
+### [sendMessage](https://core.telegram.org/bots/api#sendmessage)
 
-## [sendMessage](https://core.telegram.org/bots/api#sendmessage) Examples
-
-- ### sendMessage
+- #### sendMessage
 
 ```ts
 await bot.sendMessage(env, { chat_id, text: "Hi" });
 ```
 
-- ### sendMessage with [markdownV2](https://core.telegram.org/bots/api#markdownv2-style)
+- #### sendMessage with [markdownV2](https://core.telegram.org/bots/api#markdownv2-style)
 
 ```ts
 await bot.sendMessage(env, {
@@ -27,7 +25,7 @@ await bot.sendMessage(env, {
 });
 ```
 
-- ### sendMessage with [Inline Keyboard](https://core.telegram.org/bots/features#inline-keyboards)
+- #### sendMessage with [Inline Keyboard](https://core.telegram.org/bots/features#inline-keyboards)
 
 ```ts
 await bot.sendMessage(env, {
