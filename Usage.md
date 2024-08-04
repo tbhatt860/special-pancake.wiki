@@ -1,11 +1,20 @@
-| Method          | Docs                                |      | Method          | Docs                                |
-| --------------- | ----------------------------------- |      | --------------- | ----------------------------------- |
-| sendMessage     | [sendMessage.md](#sendMessage)      |      | sendMessage     | [sendMessage.md](#sendMessage)      |
-| sendPhoto       | [sendPhoto.md](#sendPhoto)          |      | sendPhoto       | [sendPhoto.md](#sendPhoto)          |
-| forwardMessage  | [forwardMessage](#forwardMessage)   |      | forwardMessage  | [forwardMessage](#forwardMessage)   |
-| forwardMessages | [forwardMessages](#forwardMessages) |      | forwardMessages | [forwardMessages](#forwardMessages) |
-| sendAudio       | [sendAudio ](#sendAudio)            |      | sendAudio       | [sendAudio ](#sendAudio)            |
-| sendDocument    | [sendDocument ](#sendDocument)      |      | sendDocument    | [sendDocument ](#sendDocument)      |
+## USAGE
+
+| Method                 | Docs                                              |
+| ---------------------- | ------------------------------------------------- |
+| sendMessage            | [sendMessage.md](#sendMessage)                    |
+| sendPhoto              | [sendPhoto.md](#sendPhoto)                        |
+| forwardMessage         | [forwardMessage](#forwardMessage)                 |
+| forwardMessages        | [forwardMessages](#forwardMessages)               |
+| sendAudio              | [sendAudio ](#sendAudio)                          |
+| sendDocument           | [sendDocument ](#sendDocument)                    |
+| sendAnimation          | [sendAnimation](#sendAnimation)                   |
+| sendMediaGroup         | [sendMediaGroup](#sendMediaGroup)                 |
+| sendChatAction         | [sendChatAction](#sendChatAction)                 |
+| getFile                | [getFile](#getFile)                               |
+| editMessageText        | [editMessageText](#editMessageText)               |
+| editMessageMedia       | [editMessageMedia](#editMessageMedia)             |
+| editMessageReplyMarkup | [editMessageReplyMarkup](#editMessageReplyMarkup) |
 
 ### sendMessage
 
@@ -46,16 +55,22 @@ await bot.sendMessage(env, {
 
 ### forwardMessage
 
-
-
 ### forwardMessages
 
+### sendAudio
 
+### sendDocument
 
-### sendAudio 
+### sendAnimation
 
+### sendMediaGroup
 
+### sendChatAction
 
-### sendDocument 
+### getFile
 
+### editMessageText
 
+### editMessageMedia
+
+### editMessageReplyMarkup
